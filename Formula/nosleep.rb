@@ -1,10 +1,10 @@
 class Nosleep < Formula
   desc "Keep your Mac awake (even with the lid closed) — a friendly wrapper for pmset"
   homepage "https://github.com/tmad4000/nosleep"
-  url "https://github.com/tmad4000/nosleep/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "b7943c6831cb79bf7f785849b58f86be72147d423b702270d0ca2996f5b1849f"
+  url "https://github.com/tmad4000/nosleep/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "c2fa1b80de60e9cffd1d32cd1bade1e57651db6f5bf1479775ebb70fa9c2dbd1"
   license "MIT"
-  version "1.3.0"
+  version "1.4.0"
 
   depends_on :macos
 
